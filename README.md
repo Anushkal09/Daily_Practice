@@ -1,2 +1,2 @@
 # Daily_Practice
-Day to day Practice of coding 
+Day to day Practice of coding
